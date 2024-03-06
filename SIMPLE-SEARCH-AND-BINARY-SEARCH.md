@@ -3,7 +3,7 @@ Misal kamu dan teman kamu bermain bermain tebak angka, kamu sebagai penebak dan 
 
 Misal kamu mulai menebak dari angka 1, 2, 3, 4, ... maka temanmu mulai mengatakan 'terlalu rendah!' 'terlalu tinggi!'. Selain dikatakan *Simple Search* hal ini juga dapat disebut Simple Search, karena kamu hanya akan mengeliminasi satu angka. Jadi, jika angka yang dipilih adalah 99 maka, kamu akan melakukan 99 tebakan untuk menemukannya.
 
-#simple binary
+# simple binary
 
 Misalnya kita memahami arti sebuah kata yang diawali huruf K. Huruf K dalam kamus tidak boleh berada di depan, melainkan di tengah. Jadi untuk menghemat waktu, Anda bisa langsung membuka bagian tengah buku kamus dan mendapatkan huruf K dengan cepat.
 
